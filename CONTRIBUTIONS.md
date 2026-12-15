@@ -18,5 +18,5 @@
 
 ## Registro de cambios hacia la integración
 - **Bloque 1 (para `AccountStats` y `Evaluator`):** `OddSketch.java`, `NeighborhoodSimilarity.java`, `BalancedAccounts.java`.
-- **Bloque 2 (pendiente):** `AccountGraph.java`, `TransferBatch.java`.
+- **Bloque 2 (subido al repositorio personal):** `AccountGraph.java`, `TransferBatch.java`, `TestsB.java`, `docs/evidencia/B.md`, `docs/research/B.md`.
 - *(Los SHA finales personal e integrado se registran en Moodle al cierre de la entrega, sin incluirlos dentro del propio commit que identifican).*
